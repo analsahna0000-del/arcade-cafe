@@ -1,3 +1,8 @@
 html, body { margin: 0; padding: 0; background: #050505; }
 body { -webkit-text-size-adjust: 100%; }
 #root { min-height: 100vh; }
+.arc-contact { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
+.arc-contact-label { color: #f07f1e; font-weight: 800; }
+.arc-tel { color: #fff; text-decoration: none; font-weight: 800; letter-spacing: .5px; border-bottom: 1px dashed rgba(240,127,30,.6); padding-bottom: 2px; }
+.arc-wa { display: inline-flex; align-items: center; gap: 8px; background: #1faa53; color: #fff; text-decoration: none; font-weight: 800; padding: 8px 16px; border-radius: 999px; box-shadow: 0 6px 18px rgba(31,170,83,.35); }
+@media (max-width: 420px) { .arc-contact { justify-content: center; } }
