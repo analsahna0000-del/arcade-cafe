@@ -9,7 +9,7 @@ body { -webkit-text-size-adjust: 100%; }
 a.arc-chip { text-decoration: none; color: inherit; }
 .arc-map { display: inline-block; background: #f07f1e; color: #1a0f00; font-weight: 800; text-decoration: none; padding: 9px 18px; border-radius: 999px; box-shadow: 0 6px 18px rgba(240,127,30,.35); }
 .arc-slot.is-short { position: relative; opacity: .5; text-decoration: none; cursor: pointer; }
-.arc-slot.is-short::after { content: "ساعة واحدة بس"; position: absolute; inset-inline: 2px; bottom: 2px; font-size: 9px; font-weight: 800; color: #ffae4d; }
+.arc-slot.is-short::after { content: attr(data-hint); position: absolute; inset-inline: 2px; bottom: 2px; font-size: 9px; font-weight: 800; color: #ffae4d; }
 .arc-slot.is-short { opacity: 1; color: #8a8a8a; min-height: 62px; padding-bottom: 22px; border-style: dashed; }
 .arc-slot.is-short::after { font-size: 12px; font-weight: 800; color: #ffae4d; bottom: 5px; white-space: nowrap; }
 .arc-slot.is-short.is-on { color: #fff; }
